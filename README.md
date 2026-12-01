@@ -43,6 +43,8 @@ I enjoy turning modern technologies into practical solutions and sharing lessons
 > A periodically refreshed, AI-generated view based on publicly available information.
 
 <!-- recent-updates:start -->
+- Maintains an open-source ASP.NET Core library for hosting multiple Model Context Protocol (MCP) endpoints, each exposing its own tool set, published as a NuGet package. [McpEndpointExtensions](https://github.com/poychang/McpEndpointExtensions)
+- Maintains Translator for Command Palette, a .NET 10 Windows Command Palette extension with Bing, Google, and Aliyun translation providers. [CmdPalTranslator](https://github.com/poychang/CmdPalTranslator)
 <!-- recent-updates:end -->
 
 ## Community
