@@ -43,6 +43,9 @@ I enjoy turning modern technologies into practical solutions and sharing lessons
 > A periodically refreshed, AI-generated view based on publicly available information.
 
 <!-- recent-updates:start -->
+- Writes about how AI-assisted development changes engineering practice, including how version control may increasingly be operated by AI while developers still need to understand change history. [Source](https://github.com/poychang/blog.poychang.net/blob/main/source/_posts/2026/2026-12-28-git-in-the-age-of-ai.md)
+- Publishes McpEndpointExtensions, an ASP.NET Core library for hosting multiple Model Context Protocol endpoints with separate tool sets in one application. [Source](https://github.com/poychang/McpEndpointExtensions/blob/main/README.md)
+- Builds developer tooling such as .NET File Apps Toolkit, a Visual Studio Code extension for running and managing .NET 10+ file-based apps. [Source](https://github.com/poychang/dotnet-file-apps-toolkit/blob/main/README.md)
 <!-- recent-updates:end -->
 
 ## Community
